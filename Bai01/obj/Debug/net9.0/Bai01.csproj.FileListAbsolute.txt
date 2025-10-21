@@ -1,0 +1,14 @@
+C:\ProgramData\PhoenixOS\0ptional\workspace\C#\BTH2\Bai01\bin\Debug\net9.0\Bai01.exe
+C:\ProgramData\PhoenixOS\0ptional\workspace\C#\BTH2\Bai01\bin\Debug\net9.0\Bai01.deps.json
+C:\ProgramData\PhoenixOS\0ptional\workspace\C#\BTH2\Bai01\bin\Debug\net9.0\Bai01.runtimeconfig.json
+C:\ProgramData\PhoenixOS\0ptional\workspace\C#\BTH2\Bai01\bin\Debug\net9.0\Bai01.dll
+C:\ProgramData\PhoenixOS\0ptional\workspace\C#\BTH2\Bai01\bin\Debug\net9.0\Bai01.pdb
+C:\ProgramData\PhoenixOS\0ptional\workspace\C#\BTH2\Bai01\obj\Debug\net9.0\Bai01.GeneratedMSBuildEditorConfig.editorconfig
+C:\ProgramData\PhoenixOS\0ptional\workspace\C#\BTH2\Bai01\obj\Debug\net9.0\Bai01.AssemblyInfoInputs.cache
+C:\ProgramData\PhoenixOS\0ptional\workspace\C#\BTH2\Bai01\obj\Debug\net9.0\Bai01.AssemblyInfo.cs
+C:\ProgramData\PhoenixOS\0ptional\workspace\C#\BTH2\Bai01\obj\Debug\net9.0\Bai01.csproj.CoreCompileInputs.cache
+C:\ProgramData\PhoenixOS\0ptional\workspace\C#\BTH2\Bai01\obj\Debug\net9.0\Bai01.dll
+C:\ProgramData\PhoenixOS\0ptional\workspace\C#\BTH2\Bai01\obj\Debug\net9.0\refint\Bai01.dll
+C:\ProgramData\PhoenixOS\0ptional\workspace\C#\BTH2\Bai01\obj\Debug\net9.0\Bai01.pdb
+C:\ProgramData\PhoenixOS\0ptional\workspace\C#\BTH2\Bai01\obj\Debug\net9.0\Bai01.genruntimeconfig.cache
+C:\ProgramData\PhoenixOS\0ptional\workspace\C#\BTH2\Bai01\obj\Debug\net9.0\ref\Bai01.dll
